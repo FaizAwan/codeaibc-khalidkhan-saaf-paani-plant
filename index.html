@@ -1,0 +1,145 @@
+<!doctype html><html lang="ur"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saaf Paani Plant — RO Paani, Bottle Delivery (Sample)</title>
+<meta name="description" content="Water plant sample website — bottle plan picker, ghar ki paani zaroorat calculator, WhatsApp order.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Tahoma,sans-serif;background:#eaf7fc;color:#07304a;overflow-x:hidden}
+.wrap{max-width:1120px;margin:auto;padding:0 18px}a{color:inherit}
+.top{position:sticky;top:0;z-index:20;background:rgba(4,60,92,.94);backdrop-filter:blur(8px);color:#fff}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;gap:10px}
+.logo{font-weight:900;font-size:21px}.logo span{color:#4dd8ff}
+.btn{display:inline-block;background:linear-gradient(135deg,#00a8e8,#0077b6);color:#fff;padding:14px 26px;border-radius:999px;font-weight:900;text-decoration:none;border:0;cursor:pointer;min-height:48px;transition:.25s;box-shadow:0 14px 30px #0077b644}
+.btn:hover{transform:translateY(-3px)}.btn.light{background:#fff;color:#0077b6}
+.hero{position:relative;padding:76px 0 130px;overflow:hidden;background:linear-gradient(180deg,#bfeaff,#eaf7fc)}
+h1{font-size:clamp(40px,7.5vw,78px);line-height:1.05;margin:12px 0;max-width:760px}h1 span{color:#0077b6}
+.hero p{line-height:1.75;font-size:17px;max-width:590px;color:#2a5a78}
+.sample{background:#0077b6;color:#fff;font-size:11px;font-weight:900;padding:3px 9px;border-radius:99px;vertical-align:middle}
+.bubble{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ffffffdd,#4dd8ff55 55%,#00a8e833);border:1px solid #ffffffaa;animation:rise linear infinite}
+@keyframes rise{from{transform:translateY(30px);opacity:0}18%{opacity:1}to{transform:translateY(-46vh);opacity:0}}
+.waves{position:absolute;left:0;right:0;bottom:-6px;height:96px;pointer-events:none}
+.waves svg{width:200%;height:100%;animation:waveMove 9s linear infinite}
+@keyframes waveMove{to{transform:translateX(-50%)}}
+.bottleArt{position:absolute;right:7%;bottom:104px;width:118px;height:300px;border:5px solid #0077b6;border-radius:26px 26px 34px 34px;background:#ffffff88;overflow:hidden;box-shadow:0 30px 60px #0077b633;animation:bob 5s ease-in-out infinite alternate}
+.bottleArt:before{content:"";position:absolute;top:-34px;left:50%;transform:translateX(-50%);width:44px;height:34px;background:#0077b6;border-radius:8px 8px 0 0}
+.bottleWater{position:absolute;left:0;right:0;bottom:0;height:72%;background:linear-gradient(180deg,#4dd8ff,#0077b6);transition:height .8s}
+.bottleWater:before{content:"";position:absolute;top:-12px;left:0;right:0;height:24px;border-radius:50%;background:#4dd8ff;animation:slosh 2.6s ease-in-out infinite alternate}
+@keyframes slosh{from{transform:translateX(-6px) rotate(-2deg)}to{transform:translateX(6px) rotate(2deg)}}
+@keyframes bob{from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(-16px) rotate(2deg)}}
+.marq{background:#0077b6;color:#dff4ff;overflow:hidden;white-space:nowrap;padding:11px 0;font-weight:900}
+.marq div{display:inline-block;animation:mq 20s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:62px 0}h2{font-size:clamp(28px,4.5vw,44px);margin:0 0 8px}h2 span{color:#00a8e8}.sub{line-height:1.7;color:#2a5a78;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.plan{background:#fff;border:2px solid #bfe6f7;border-radius:24px;padding:28px;cursor:pointer;transition:.3s;transform-style:preserve-3d;position:relative;text-align:center}
+.plan:hover{transform:translateY(-7px);box-shadow:0 26px 50px #0077b622}.plan.on{border-color:#0077b6;box-shadow:0 20px 44px #0077b633}
+.plan .ic{font-size:54px}.plan p{color:#2a5a78;line-height:1.65;font-size:14px}
+.price{font-size:27px;color:#0077b6;font-weight:900}
+.badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%) rotate(-2deg);background:#ff8c00;color:#fff;font-size:12px;font-weight:900;padding:5px 14px;border-radius:99px;white-space:nowrap}
+.panel{background:#fff;border:2px solid #bfe6f7;border-radius:26px;padding:30px;box-shadow:10px 10px 0 #bfeaff;display:grid;grid-template-columns:1.15fr .85fr;gap:28px}
+label{font-weight:900;display:block;margin:16px 0 7px}
+input,select,textarea{width:100%;padding:14px;border:2px solid #bfe6f7;border-radius:12px;font-size:16px;min-height:48px;background:#f4fbff}
+input[type=range]{accent-color:#00a8e8;padding:0}.big{font-size:34px;color:#0077b6}
+.miniBottle{width:74px;height:170px;border:4px solid #0077b6;border-radius:16px 16px 22px 22px;margin:0 auto;position:relative;overflow:hidden;background:#f4fbff}
+.miniWater{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,#4dd8ff,#0077b6);transition:height .7s}
+.slip{background:#043c5c;color:#dff4ff;border-radius:18px;padding:22px;line-height:1.9;height:fit-content;position:sticky;top:84px}
+.slip b{color:#4dd8ff}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.step{background:#fff;border-radius:20px;padding:22px;text-align:center;border:2px solid #bfe6f7;transition:.3s}
+.step:hover{transform:translateY(-6px)}.step .ic{font-size:40px}.step p{color:#2a5a78;font-size:14px;line-height:1.6}
+.reveal{opacity:0;transform:translateY(32px);transition:.8s}.reveal.in{opacity:1;transform:none}
+footer{background:#043c5c;color:#bfe6f7;text-align:center;padding:36px 18px;line-height:1.8}
+.wa{position:fixed;right:16px;bottom:16px;z-index:30;background:#25d366;color:#06351a;font-weight:900;padding:15px 20px;border-radius:999px;text-decoration:none;box-shadow:0 14px 30px #0006}
+@media(max-width:980px){.bottleArt{display:none}}
+@media(max-width:860px){.panel,.grid,.steps{grid-template-columns:1fr}.slip{position:static}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header class="top"><div class="wrap"><div class="logo">💧 SAAF <span>PAANI</span> Plant</div><a class="btn light" href="#order">Bottle Mangwayein</a></div></header>
+<div class="hero" id="hero">
+<div class="bottleArt"><div class="bottleWater" id="heroWater"></div></div>
+<div class="wrap"><span class="sample">SAMPLE WEBSITE</span>
+<h1>Saaf paani,<br><span>sehat bhari</span> zindagi</h1>
+<p>RO plant ka saaf aur meetha paani, 19 litre bottle mein seedha aapke ghar ya office tak. Pehle hisab lagayein ke aapke ghar ko kitna paani chahiye.</p>
+<a class="btn" href="#calc">Paani Ka Hisab Lagayein 💧</a> <a class="btn light" href="#plans">Bottle Plan Dekhein</a>
+</div>
+<div class="waves"><svg viewBox="0 0 1200 100" preserveAspectRatio="none"><path d="M0,55 C150,95 300,15 450,55 C600,95 750,15 900,55 C1050,95 1150,25 1200,55 L1200,100 L0,100 Z" fill="#0077b6" opacity=".28"/><path d="M0,70 C180,30 340,100 520,70 C700,40 860,100 1040,70 C1120,56 1170,66 1200,70 L1200,100 L0,100 Z" fill="#00a8e8" opacity=".4"/></svg></div>
+</div>
+<div class="marq"><div>💧 RO SAAF PAANI • 🚚 GHAR TAK DELIVERY • 🧴 19 LITRE BOTTLE • ♻️ KHALI BOTTLE WAPAS • 💧 RO SAAF PAANI • 🚚 GHAR TAK DELIVERY • 🧴 19 LITRE BOTTLE • ♻️ KHALI BOTTLE WAPAS •&nbsp;</div></div>
+<section id="calc"><div class="wrap reveal"><h2>Ghar ko kitna <span>paani chahiye?</span></h2>
+<p class="sub">Afraad ki tadaad batayein — hum andaza lagayenge roz kitna peene ka paani lagega aur mahinay mein kitni bottles. Ye sirf andaza hai (Sample).</p>
+<div class="panel"><div>
+<label>Ghar / office mein kitne afraad? <span class="big" id="pOut">5</span></label>
+<input type="range" id="persons" min="1" max="40" step="1" value="5">
+<label>Paani kis kis kaam ke liye?</label>
+<select id="use"><option value="2.5">Sirf peene ke liye (andazan 2.5 litre / banda / roz)</option>
+<option value="4">Peena + khana pakana (andazan 4 litre / banda / roz)</option>
+<option value="6">Peena + khana + chai/mehman zyada (6 litre / banda / roz)</option></select>
+<label>Delivery kitne din baad?</label>
+<select id="freq"><option value="2">Har doosre din</option><option value="3" selected>Har teesre din</option><option value="7">Haftay mein ek dafa</option></select>
+</div><div style="text-align:center">
+<div class="miniBottle"><div class="miniWater" id="miniWater"></div></div>
+<p id="bottleMsg" style="font-weight:900;line-height:1.6"></p>
+<div class="slip" id="calcSlip" style="text-align:left"></div>
+</div></div></div></section>
+<section id="plans" style="background:#dff4ff"><div class="wrap reveal"><h2>Bottle <span>plan chunein</span></h2>
+<p class="sub">Plan dabayein — order slip bhar jayegi. Qeematein Sample hain, bottle ki zamanat alag se confirm hogi.</p>
+<div class="grid" id="planGrid"></div></div></section>
+<section><div class="wrap reveal"><h2>Paani saaf <span>kaise hota hai?</span></h2>
+<div class="steps">
+<div class="step"><div class="ic">🚰</div><h3>1. Paani bharna</h3><p>Plant par paani tank mein jama hota hai.</p></div>
+<div class="step"><div class="ic">🧪</div><h3>2. RO filter</h3><p>Reverse osmosis se namak aur gandagi alag.</p></div>
+<div class="step"><div class="ic">🦠</div><h3>3. UV safai</h3><p>UV roshni se jaraseem khatam kiye jate hain.</p></div>
+<div class="step"><div class="ic">🚚</div><h3>4. Ghar delivery</h3><p>Seal band bottle aapke darwaze tak.</p></div>
+</div></div></section>
+<section id="order"><div class="wrap reveal"><h2>Order <span>bhejein</span></h2>
+<p class="sub">Submit par plan aur hisab ke saath order WhatsApp par jayega. Payment JazzCash / Easypaisa / Cash, delivery par bhi.</p>
+<div class="panel"><form id="form">
+<label>Aapka naam</label><input id="name" required placeholder="Masalan: Shazia Bibi">
+<label>Mobile / WhatsApp number</label><input id="phone" required inputmode="tel" placeholder="03XX-XXXXXXX">
+<label>Delivery ka pata / ilaqa</label><input id="address" placeholder="Mohalla, gali, sheher">
+<label>Note</label><textarea id="note" rows="3" placeholder="Shaam ko delivery karna, doosri manzil..."></textarea>
+<br><button class="btn" type="submit" style="width:100%">WhatsApp Par Order Bhejein 💧</button>
+</form><div class="slip" id="orderSlip"></div></div></div></section>
+<footer>Saaf Paani Plant <span class="sample">SAMPLE</span><br>Pakistan • WhatsApp: 0305 8545286 • JazzCash / Easypaisa / Cash<br>Qeematein Sample hain — asal rate client lagayega.</footer>
+<a class="wa" href="https://wa.me/923058545286?text=Assalamualaikum!%20Paani%20ki%20bottle%20mangwani%20hai." target="_blank" rel="noopener">WhatsApp Karein</a>
+<script>
+/* ===== CLIENT SETTINGS / CONFIG — sirf yahan se badlein ===== */
+const CONFIG={
+ business:"Saaf Paani Plant",
+ whatsapp:"923058545286",
+ bottleLitres:19,
+ plans:[
+  {name:"Ghar Plan",icon:"🏠",bottles:12,price:3600,desc:"Chotay khandan ke liye — mahinay mein 12 bottles (19 litre)."},
+  {name:"Khandan Plan",icon:"👨‍👩‍👧‍👦",bottles:24,price:6600,badge:"POPULAR",desc:"Baray khandan ke liye — mahinay mein 24 bottles, per bottle sasta."},
+  {name:"Office / Dukaan Plan",icon:"🏢",bottles:40,price:10000,desc:"Office, dukaan aur masjid ke liye — 40 bottles mahina."}
+ ]};
+/* ===== CONFIG KHATAM ===== */
+const $=id=>document.getElementById(id),fmt=n=>"Rs "+Math.round(n).toLocaleString("en-PK");
+let sel=1;
+$("planGrid").innerHTML=CONFIG.plans.map((p,i)=>`<article class="plan tilt" data-i="${i}">${p.badge?`<span class="badge">${p.badge}</span>`:""}<div class="ic">${p.icon}</div><h3>${p.name}</h3><p>${p.desc}</p><div class="price">${fmt(p.price)} / mahina <span class="sample">SAMPLE</span></div><p>Per bottle: ${fmt(p.price/p.bottles)}</p></article>`).join("");
+function calc(){const people=+$("persons").value,perDay=people*+$("use").value;
+ const perMonthBottles=Math.ceil(perDay*30/CONFIG.bottleLitres);
+ const perDelivery=Math.max(1,Math.ceil(perDay*+$("freq").value/CONFIG.bottleLitres));
+ $("pOut").textContent=people;
+ const fill=Math.min(100,perDay/ (40*6) *100+18);
+ $("miniWater").style.height=fill+"%";$("heroWater").style.height=fill+"%";
+ $("bottleMsg").textContent=`Roz andazan ${perDay.toFixed(1)} litre • Mahinay mein takreeban ${perMonthBottles} bottles`;
+ const plan=CONFIG.plans[sel];
+ const advice=perMonthBottles<=12?"Ghar Plan theek rahega":perMonthBottles<=24?"Khandan Plan theek rahega":"Office / Dukaan Plan ya zyada bottles chahiye hongi";
+ $("calcSlip").innerHTML=`<b>💧 PAANI HISAB (Sample andaza)</b><br>Afraad: <b>${people}</b><br>Roz zaroorat: ${perDay.toFixed(1)} litre<br>Mahinay ki bottles: <b>${perMonthBottles}</b> (19 litre wali)<br>Har delivery par: ${perDelivery} bottle<br>Mashwara: <b>${advice}</b>`;
+ $("orderSlip").innerHTML=`<b>🧴 ORDER SLIP (Sample)</b><br>Naam: ${$("name").value||"—"}<br>Mobile: ${$("phone").value||"—"}<br>Pata: ${$("address").value||"—"}<br>Plan: <b>${plan.name}</b> (${plan.bottles} bottles/mahina)<br>Afraad: ${people} • Andaza zaroorat: ${perMonthBottles} bottles/mahina<br>Mahina qeemat: <b>${fmt(plan.price)}</b>`;
+ document.querySelectorAll(".plan").forEach((c,i)=>c.classList.toggle("on",i===sel));
+ return{people,perMonthBottles,plan};}
+document.querySelectorAll(".plan").forEach(c=>{c.onclick=()=>{sel=+c.dataset.i;calc();document.getElementById("order").scrollIntoView({behavior:"smooth"});};
+ c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${x*8}deg) rotateX(${-y*8}deg) translateY(-5px)`;});
+ c.addEventListener("pointerleave",()=>c.style.transform="");});
+["persons","use","freq","name","phone","address","note"].forEach(id=>$(id).addEventListener("input",calc));
+$("form").onsubmit=e=>{e.preventDefault();const t=calc();
+ const msg=`Assalamualaikum! ${CONFIG.business} order:%0ANaam: ${encodeURIComponent($("name").value)}%0AMobile: ${encodeURIComponent($("phone").value)}%0APata: ${encodeURIComponent($("address").value||"-")}%0APlan: ${encodeURIComponent(t.plan.name)} (${t.plan.bottles} bottles/mahina, ${fmt(t.plan.price)} Sample)%0AAfraad: ${t.people}%0AAndaza zaroorat: ${t.perMonthBottles} bottles/mahina%0ANote: ${encodeURIComponent($("note").value||"-")}`;
+ window.open(`https://wa.me/${CONFIG.whatsapp}?text=${msg}`,"_blank");};
+for(let i=0;i<16;i++){const b=document.createElement("div");b.className="bubble";
+ const s=10+Math.random()*44;b.style.width=s+"px";b.style.height=s+"px";
+ b.style.left=Math.random()*96+"%";b.style.bottom=(4+Math.random()*26)+"%";
+ b.style.animationDuration=(5+Math.random()*6)+"s";b.style.animationDelay=(Math.random()*5)+"s";
+ $("hero").appendChild(b);}
+const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add("in")),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+calc();
+</script></body></html>
